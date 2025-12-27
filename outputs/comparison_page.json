@@ -1,0 +1,15 @@
+{
+  "page_type": "comparison",
+  "product_a": "GlowBoost Vitamin C Serum",
+  "product_b": "RadiancePlus Serum",
+  "comparison": {
+    "price_comparison": {
+      "GlowBoost Vitamin C Serum": 699,
+      "RadiancePlus Serum": 799
+    },
+    "ingredient_difference": [
+      "Hyaluronic Acid",
+      "Niacinamide"
+    ]
+  }
+}
